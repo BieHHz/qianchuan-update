@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
-  "url": "https://example.com/download",
-  "note": "发布新版本时改这里：version 加一档（要大于 exe 里的 APP_VERSION），url 换成新的下载页"
+  "version": "1.2.6",
+  "url": "",
+  "note": "v1.2.6：修双开互相覆盖导致任务消失、重启后中断任务带提示、清空/排序/暂停/标签修复"
 }
